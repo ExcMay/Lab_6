@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"work6","l":"CloneType"},{"p":"work6","l":"CompositeElement"},{"p":"work6","l":"DocumentElement"},{"p":"work6","l":"Main"},{"p":"work6","l":"SimpleElement"}];updateSearchResults();
